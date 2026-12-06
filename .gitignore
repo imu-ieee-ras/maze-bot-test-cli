@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+/logs/
+/robot_telemetry_log.csv
+/surus_verisi.csv
